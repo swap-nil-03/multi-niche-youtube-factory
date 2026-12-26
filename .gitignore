@@ -7,3 +7,6 @@ client_secrets.json
 token.json
 renders/
 assets/private/
+media/outputs/
+media/assets/*
+!media/assets/README.txt
